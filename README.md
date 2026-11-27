@@ -5,7 +5,7 @@ Deep navy background with cool slate text and bright teal, sky and amber accents
 Markdown gets its own colours while editing: each heading level, bold, italic, inline code, links, list bullets and quotes.
 With the themed-markdown-notebook-render extension the same colours show in notebook Markdown cells.
 
-JSON, YAML and XML have muted punctuation, so keys, values and tags stand out. Jinja templates (`{{ }}`, `{% %}`, `{# #}`) are highlighted in italic greens inside YAML, HTML, XML, JSON and Python strings, with no extra extension. f-strings are left alone, since `{{` there is an escaped brace. Only single-line tags are recognised.
+JSON, YAML and XML have muted punctuation, so keys, values and tags stand out. JSON and YAML keys are coloured by depth, in five blues that repeat from the sixth level on. Jinja templates (`{{ }}`, `{% %}`, `{# #}`) are highlighted in italic greens inside YAML, HTML, XML, JSON and Python strings, with no extra extension. f-strings are left alone, since `{{` there is an escaped brace. Only single-line tags are recognised.
 
 ![Markdown in a notebook with Midnight Slate: headings, inline styles, lists and quotes](images/markdown.png)
 
